@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-11-29T09:38:06+08:00",
+  "updated_at": "2026-11-29T17:25:17+08:00",
   "data_date": "2026-11-29",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -822,8 +822,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-11-29",
-      "movie": "劇場版 排球少年!! 垃圾場的決戰",
-      "version": "DVA 日語",
+      "movie": "哥吉拉-0.0",
+      "version": "巨幕 日語",
       "times": [
         "08:50"
       ]
@@ -831,8 +831,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-11-29",
-      "movie": "哥吉拉-0.0",
-      "version": "巨幕 日語",
+      "movie": "劇場版 排球少年!! 垃圾場的決戰",
+      "version": "DVA 日語",
       "times": [
         "08:50"
       ]
@@ -897,6 +897,15 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-11-29",
+      "movie": "與達賴喇嘛談心：尋找幸福的智慧",
+      "version": "數位 英語",
+      "times": [
+        "09:20"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-11-29",
       "movie": "同級生：十週年重映",
       "version": "數位 日語",
       "times": [
@@ -911,15 +920,6 @@
       "times": [
         "09:20",
         "13:40"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-11-29",
-      "movie": "與達賴喇嘛談心：尋找幸福的智慧",
-      "version": "數位 英語",
-      "times": [
-        "09:20"
       ]
     },
     {
@@ -960,6 +960,15 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-11-29",
+      "movie": "偵戰",
+      "version": "數位 粵語",
+      "times": [
+        "11:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-11-29",
       "movie": "名偵探柯南 第30號殺人事件",
       "version": "數位 日語",
       "times": [
@@ -971,8 +980,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-11-29",
-      "movie": "偵戰",
-      "version": "數位 粵語",
+      "movie": "世紀初戀 楊麗花",
+      "version": "數位 國語",
       "times": [
         "11:00"
       ]
@@ -980,10 +989,17 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-11-29",
-      "movie": "世紀初戀 楊麗花",
+      "movie": "歡迎光臨魔法秘境",
       "version": "數位 國語",
       "times": [
-        "11:00"
+        "11:10",
+        "12:00",
+        "13:20",
+        "15:30",
+        "16:20",
+        "17:40",
+        "19:50",
+        "22:50"
       ]
     },
     {
@@ -1002,22 +1018,6 @@
       "version": "數位 英語",
       "times": [
         "11:10"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-11-29",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "數位 國語",
-      "times": [
-        "11:10",
-        "12:00",
-        "13:20",
-        "15:30",
-        "16:20",
-        "17:40",
-        "19:50",
-        "22:50"
       ]
     },
     {
@@ -1120,20 +1120,20 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-11-29",
-      "movie": "綻放的巴黎之星 夜光特別場",
-      "version": "數位 日語",
-      "times": [
-        "13:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-11-29",
       "movie": "飢餓遊戲：黎明收割",
       "version": "ULTRA 英語",
       "times": [
         "13:00",
         "20:50"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-11-29",
+      "movie": "綻放的巴黎之星 夜光特別場",
+      "version": "數位 日語",
+      "times": [
+        "13:00"
       ]
     },
     {
@@ -1177,7 +1177,7 @@
       "cinema_id": "station-showtime",
       "date": "2026-11-29",
       "movie": "(現場直播) NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
-      "version": "數位 韓語",
+      "version": "SCREENX 韓語",
       "times": [
         "15:00"
       ]
@@ -1186,7 +1186,7 @@
       "cinema_id": "station-showtime",
       "date": "2026-11-29",
       "movie": "(現場直播) NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
-      "version": "SCREENX 韓語",
+      "version": "數位 韓語",
       "times": [
         "15:00"
       ]
