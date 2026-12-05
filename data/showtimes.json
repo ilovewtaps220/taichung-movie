@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-05T06:52:47+08:00",
+  "updated_at": "2026-12-05T11:57:44+08:00",
   "data_date": "2026-12-05",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -883,28 +883,6 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-05",
-      "movie": "戴帽子的貓",
-      "version": "數位 英語",
-      "times": [
-        "10:00",
-        "19:40",
-        "20:50",
-        "23:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-05",
-      "movie": "飢餓遊戲：黎明收割",
-      "version": "SCREENX 英語",
-      "times": [
-        "10:00",
-        "21:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-05",
       "movie": "歡迎光臨魔法秘境",
       "version": "數位 國語",
       "times": [
@@ -917,6 +895,18 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-05",
+      "movie": "戴帽子的貓",
+      "version": "數位 英語",
+      "times": [
+        "10:00",
+        "19:40",
+        "20:50",
+        "23:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-05",
       "movie": "神隱少女",
       "version": "數位 日語",
       "times": [
@@ -924,6 +914,16 @@
         "12:30",
         "14:20",
         "18:40"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-05",
+      "movie": "飢餓遊戲：黎明收割",
+      "version": "SCREENX 英語",
+      "times": [
+        "10:00",
+        "21:30"
       ]
     },
     {
@@ -947,6 +947,17 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-05",
+      "movie": "我就是洛基",
+      "version": "數位 英語",
+      "times": [
+        "10:20",
+        "14:55",
+        "20:10"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-05",
       "movie": "哥吉拉-0.0",
       "version": "DVA 日語",
       "times": [
@@ -965,26 +976,13 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-05",
-      "movie": "我就是洛基",
-      "version": "數位 英語",
-      "times": [
-        "10:20",
-        "14:55",
-        "20:10"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-05",
-      "movie": "飢餓遊戲：黎明收割",
+      "movie": "深淵之上",
       "version": "數位 英語",
       "times": [
         "10:30",
-        "11:50",
-        "14:50",
-        "16:45",
-        "17:50",
-        "23:00"
+        "14:45",
+        "16:35",
+        "20:40"
       ]
     },
     {
@@ -999,13 +997,15 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-05",
-      "movie": "深淵之上",
+      "movie": "飢餓遊戲：黎明收割",
       "version": "數位 英語",
       "times": [
         "10:30",
-        "14:45",
-        "16:35",
-        "20:40"
+        "11:50",
+        "14:50",
+        "16:45",
+        "17:50",
+        "23:00"
       ]
     },
     {
@@ -1057,6 +1057,15 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-05",
+      "movie": "鬼的花嫁",
+      "version": "數位 日語",
+      "times": [
+        "12:20"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-05",
       "movie": "高寮大劫",
       "version": "數位 國語",
       "times": [
@@ -1065,15 +1074,6 @@
         "17:10",
         "19:35",
         "22:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-05",
-      "movie": "鬼的花嫁",
-      "version": "數位 日語",
-      "times": [
-        "12:20"
       ]
     },
     {
@@ -1167,12 +1167,12 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-05",
-      "movie": "異世界歸來的我錯過了愛情（互動式）",
-      "version": "數位 日語",
+      "movie": "門當父不對之親家駕到",
+      "version": "數位 英語",
       "times": [
         "14:30",
-        "18:20",
-        "22:40"
+        "18:40",
+        "20:50"
       ]
     },
     {
@@ -1188,12 +1188,12 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-05",
-      "movie": "門當父不對之親家駕到",
-      "version": "數位 英語",
+      "movie": "異世界歸來的我錯過了愛情（互動式）",
+      "version": "數位 日語",
       "times": [
         "14:30",
-        "18:40",
-        "20:50"
+        "18:20",
+        "22:40"
       ]
     },
     {
@@ -1227,8 +1227,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-05",
-      "movie": "大搜查線 N.E.W.",
-      "version": "數位 日語",
+      "movie": "逃",
+      "version": "數位 英語",
       "times": [
         "16:20"
       ]
@@ -1236,8 +1236,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-05",
-      "movie": "逃",
-      "version": "數位 英語",
+      "movie": "大搜查線 N.E.W.",
+      "version": "數位 日語",
       "times": [
         "16:20"
       ]
