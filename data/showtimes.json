@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-10T02:24:05+08:00",
+  "updated_at": "2026-12-10T15:45:49+08:00",
   "data_date": "2026-12-10",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -823,15 +823,6 @@
     {
       "cinema_id": "chin-chin",
       "date": "2026-12-10",
-      "movie": "聖誕驚奇夜 Ebenezer: A Christmas Carol",
-      "version": "一般場次",
-      "times": [
-        "00:30"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-10",
       "movie": "歡迎光臨魔法秘境 Hexed",
       "version": "一般場次",
       "times": [
@@ -882,6 +873,15 @@
       "times": [
         "11:50",
         "23:00"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-10",
+      "movie": "聖誕驚奇夜 Ebenezer: A Christmas Carol",
+      "version": "一般場次",
+      "times": [
+        "00:30"
       ]
     },
     {
