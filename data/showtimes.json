@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-13T07:36:27+08:00",
+  "updated_at": "2026-12-13T18:16:46+08:00",
   "data_date": "2026-12-13",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -644,7 +644,7 @@
         "20:00",
         "21:00",
         "22:00",
-        "22:40",
+        "22:50",
         "23:40"
       ]
     },
@@ -672,7 +672,7 @@
         "00:20",
         "10:50",
         "13:40",
-        "16:20",
+        "19:00",
         "21:40"
       ]
     },
@@ -910,6 +910,28 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-13",
+      "movie": "我就是洛基",
+      "version": "數位 英語",
+      "times": [
+        "10:00",
+        "12:30",
+        "19:40",
+        "23:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-13",
+      "movie": "門當父不對之親家駕到",
+      "version": "數位 英語",
+      "times": [
+        "10:00",
+        "16:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-13",
       "movie": "歡迎光臨魔法秘境",
       "version": "數位 國語",
       "times": [
@@ -943,39 +965,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-13",
-      "movie": "我就是洛基",
-      "version": "數位 英語",
-      "times": [
-        "10:00",
-        "12:30",
-        "19:40",
-        "23:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-13",
-      "movie": "門當父不對之親家駕到",
-      "version": "數位 英語",
-      "times": [
-        "10:00",
-        "16:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-13",
-      "movie": "沙丘（重映版）",
-      "version": "數位 英語",
-      "times": [
-        "10:20"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-13",
-      "movie": "哥吉拉-0.0",
-      "version": "DVA 日語",
+      "movie": "歡迎光臨魔法秘境",
+      "version": "4DX 英語",
       "times": [
         "10:20"
       ]
@@ -994,8 +985,17 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-13",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "4DX 英語",
+      "movie": "沙丘（重映版）",
+      "version": "數位 英語",
+      "times": [
+        "10:20"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-13",
+      "movie": "哥吉拉-0.0",
+      "version": "DVA 日語",
       "times": [
         "10:20"
       ]
@@ -1023,22 +1023,22 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-13",
+      "movie": "飢餓遊戲：黎明收割",
+      "version": "SCREENX 英語",
+      "times": [
+        "10:50",
+        "22:10"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-13",
       "movie": "名偵探柯南 第30號殺人事件",
       "version": "數位 日語",
       "times": [
         "10:50",
         "12:05",
         "18:10"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-13",
-      "movie": "飢餓遊戲：黎明收割",
-      "version": "SCREENX 英語",
-      "times": [
-        "10:50",
-        "22:10"
       ]
     },
     {
@@ -1127,6 +1127,15 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-13",
+      "movie": "皎潔深宵之月",
+      "version": "數位 日語",
+      "times": [
+        "12:50"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-13",
       "movie": "晚窒息",
       "version": "數位 國語",
       "times": [
@@ -1139,17 +1148,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-13",
-      "movie": "皎潔深宵之月",
+      "movie": "庫洛魔法使 劇場版：被封印的卡片",
       "version": "數位 日語",
-      "times": [
-        "12:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-13",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "DVA 英語",
       "times": [
         "13:00"
       ]
@@ -1157,8 +1157,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-13",
-      "movie": "庫洛魔法使 劇場版：被封印的卡片",
-      "version": "數位 日語",
+      "movie": "歡迎光臨魔法秘境",
+      "version": "DVA 英語",
       "times": [
         "13:00"
       ]
@@ -1389,8 +1389,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-13",
-      "movie": "善男信女",
-      "version": "數位 粵語",
+      "movie": "Jim Queen：肌情四射",
+      "version": "數位 國語",
       "times": [
         "22:00"
       ]
@@ -1398,8 +1398,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-13",
-      "movie": "Jim Queen：肌情四射",
-      "version": "數位 國語",
+      "movie": "善男信女",
+      "version": "數位 粵語",
       "times": [
         "22:00"
       ]
