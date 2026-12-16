@@ -1,8 +1,8 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-15T21:22:48+08:00",
-  "data_date": "2026-12-15",
+  "updated_at": "2026-12-16T14:41:59+08:00",
+  "data_date": "2026-12-16",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
     "top-city": "public-showtime-fallback",
@@ -64,372 +64,244 @@
   "showtimes": [
     {
       "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "哥吉拉-0.0",
-      "version": "M.I.S.S.I.O.N. 歌劇般的潛入搜查官 片長：127分 12：40 19：20 其他戲院(57)",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
+      "version": "復仇者聯盟5 片長：151分 3D數位版 10：15 13：15 16：20 19：35 22：45 其他戲院(87)",
       "times": [
-        "10:30",
-        "18:20"
+        "00:50",
+        "09:00",
+        "11:10",
+        "12:10",
+        "14:20",
+        "15:20",
+        "17:30",
+        "18:30",
+        "20:40",
+        "21:40",
+        "23:50"
       ]
     },
     {
       "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "M.I.S.S.I.O.N. 歌劇般的潛入搜查官",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
       "version": "一般場次",
       "times": [
-        "12:40",
-        "19:20"
+        "10:15",
+        "13:15",
+        "16:20",
+        "19:35",
+        "22:45"
       ]
     },
     {
       "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "高寮大劫",
-      "version": "飢餓遊戲：黎明收割 片長：158分 11：50 14：50 17：50 20：50 其他戲院(82)",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
+      "version": "沙丘：第三部 片長：150分 09：20 12：15 15：10 18：10 21：10 00：10 其他戲院(91)",
       "times": [
-        "10:05",
+        "13:50",
+        "16:50",
+        "19:05",
+        "22:10"
+      ]
+    },
+    {
+      "cinema_id": "top-city",
+      "date": "2026-12-16",
+      "movie": "沙丘：第三部",
+      "version": "一般場次",
+      "times": [
+        "00:10",
+        "09:20",
         "12:15",
-        "14:40",
-        "17:05",
-        "19:30",
-        "20:30",
-        "21:55"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "飢餓遊戲：黎明收割",
-      "version": "一般場次",
-      "times": [
-        "11:50",
-        "14:50",
-        "17:50",
-        "20:50"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "名偵探柯南 第30號殺人事件",
-      "version": "哥吉拉-0.0 片長：135分 13：10 20：55 其他戲院(80)",
-      "times": [
-        "10:35",
-        "17:25"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "哥吉拉-0.0",
-      "version": "一般場次",
-      "times": [
-        "13:10",
-        "20:55"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "你與花火與約定",
-      "version": "庫洛魔法使 劇場版：被封印的卡片 日語版 10：20 其他戲院(56)",
-      "times": [
-        "12:30",
-        "19:10"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "庫洛魔法使 劇場版：被封印的卡片",
-      "version": "一般場次",
-      "times": [
-        "10:20"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "戴帽子的貓",
-      "version": "戴帽子的貓 片長：107分 英語版 15：55 其他戲院(81)",
-      "times": [
-        "11:40"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "戴帽子的貓",
-      "version": "一般場次",
-      "times": [
-        "15:55"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "排球少年!! 垃圾場的決戰",
-      "version": "樂園追放 心之共鳴 片長：127分 14：25 其他戲院(29)",
-      "times": [
-        "10:05"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "樂園追放 心之共鳴",
-      "version": "一般場次",
-      "times": [
-        "14:25"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "門當父不對之親家駕到",
-      "version": "歡迎光臨魔法秘境 片長：109分 國語版 15：10 其他戲院(87)",
-      "times": [
-        "13:50"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "一般場次",
-      "times": [
-        "15:10"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "我就是洛基 片長：128分 15：45 其他戲院(54)",
-      "times": [
-        "18:15"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "我就是洛基",
-      "version": "一般場次",
-      "times": [
-        "15:45"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "暴戾夜2",
-      "version": "鬼的花嫁 片長：122分 21：10 其他戲院(22)",
-      "times": [
-        "21:50"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "鬼的花嫁",
-      "version": "一般場次",
-      "times": [
+        "15:10",
+        "18:10",
         "21:10"
       ]
     },
     {
       "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "同級生",
-      "version": "當風吹來奈義町 片長：110分 16：50 其他戲院(12)",
-      "times": [
-        "10:05"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "當風吹來奈義町",
-      "version": "一般場次",
-      "times": [
-        "16:50"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "飢餓遊戲：黎明收割",
-      "version": "後來，有個克里夫 片長：144分 IMAX版 10：00 其他戲院(7)",
-      "times": [
-        "22:00"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "後來，有個克里夫",
-      "version": "一般場次",
-      "times": [
-        "10:00"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "哥吉拉-0.0",
-      "version": "奧德賽 片長：172分 IMAX版 13：00 其他戲院(13)",
-      "times": [
-        "16:15"
-      ]
-    },
-    {
-      "cinema_id": "top-city",
-      "date": "2026-12-15",
-      "movie": "奧德賽",
-      "version": "一般場次",
-      "times": [
-        "13:00"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "暴雪",
-      "version": "屍變終夜 片長：88分 20：10 23：35 其他戲院(48)",
-      "times": [
-        "14:15",
-        "19:55"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "屍變終夜",
-      "version": "一般場次",
-      "times": [
-        "20:10",
-        "23:35"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "南國再見，南國",
-      "version": "高寮大劫 片長：123分 11：30 13：30 15：55 18：20 20：45 23：10 其他戲院(89)",
-      "times": [
-        "13:35",
-        "18:00"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "movie": "高寮大劫",
-      "version": "一般場次",
+      "version": "飢餓遊戲：黎明收割 片長：158分 08：00 13：45 22：15 其他戲院(75)",
       "times": [
-        "11:30",
-        "13:30",
-        "15:55",
-        "18:20",
-        "20:45",
-        "23:10"
+        "01:15",
+        "11:20",
+        "16:40",
+        "19:45"
       ]
     },
     {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "晚窒息",
-      "version": "飢餓遊戲：黎明收割 片長：158分 17：20 20：15 23：10 其他戲院(82)",
-      "times": [
-        "16:05",
-        "21:45",
-        "23:40"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
+      "cinema_id": "top-city",
+      "date": "2026-12-16",
       "movie": "飢餓遊戲：黎明收割",
       "version": "一般場次",
       "times": [
-        "17:20",
-        "20:15",
-        "23:10"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "袒裎相見",
-      "version": "暴戾夜2 片長：110分 15：35 22：30 其他戲院(82)",
-      "times": [
-        "13:50",
-        "19:15"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "暴戾夜2",
-      "version": "一般場次",
-      "times": [
-        "15:35",
-        "22:30"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "微笑之後：曾雅妮",
-      "version": "哥吉拉-0.0 片長：135分 17：45 其他戲院(80)",
-      "times": [
-        "13:40",
-        "20:20"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "哥吉拉-0.0",
-      "version": "一般場次",
-      "times": [
-        "17:45"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "歡迎光臨魔法秘境 片長：109分 國語版 17：05 其他戲院(87)",
-      "times": [
-        "13:20",
-        "21:25"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "一般場次",
-      "times": [
-        "17:05"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "神隱少女",
-      "version": "與達賴喇嘛談心：尋找幸福的智慧 片長：90分 11：45 其他戲院(17)",
-      "times": [
-        "11:50",
+        "08:00",
+        "13:45",
         "22:15"
       ]
     },
     {
+      "cinema_id": "top-city",
+      "date": "2026-12-16",
+      "movie": "哥吉拉-0.0",
+      "version": "角落小夥伴電影版：從天而降的雲之冒險 片長：100分 國語版 07：55 其他戲院(5)",
+      "times": [
+        "01:05",
+        "08:40"
+      ]
+    },
+    {
+      "cinema_id": "top-city",
+      "date": "2026-12-16",
+      "movie": "角落小夥伴電影版：從天而降的雲之冒險",
+      "version": "一般場次",
+      "times": [
+        "07:55"
+      ]
+    },
+    {
+      "cinema_id": "top-city",
+      "date": "2026-12-16",
+      "movie": "名偵探柯南 第30號殺人事件",
+      "version": "哥吉拉-0.0 片長：135分 黑白版 11：15 其他戲院(67)",
+      "times": [
+        "08:15"
+      ]
+    },
+    {
+      "cinema_id": "top-city",
+      "date": "2026-12-16",
+      "movie": "哥吉拉-0.0",
+      "version": "一般場次",
+      "times": [
+        "11:15"
+      ]
+    },
+    {
+      "cinema_id": "top-city",
+      "date": "2026-12-16",
+      "movie": "歡迎光臨魔法秘境",
+      "version": "沙丘：第三部 片長：150分 IMAX版 07：50 10：45 13：40 16：40 19：40 22：35 01：30 其他戲院(91)",
+      "times": [
+        "08:50"
+      ]
+    },
+    {
+      "cinema_id": "top-city",
+      "date": "2026-12-16",
+      "movie": "沙丘：第三部",
+      "version": "一般場次",
+      "times": [
+        "01:30",
+        "07:50",
+        "10:45",
+        "13:40",
+        "16:40",
+        "19:40",
+        "22:35"
+      ]
+    },
+    {
       "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "與達賴喇嘛談心：尋找幸福的智慧",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
+      "version": "復仇者聯盟5 片長：151分 3D數位版 12：10 15：20 18：30 21：40 其他戲院(87)",
+      "times": [
+        "00:30",
+        "01:20",
+        "09:00",
+        "09:30",
+        "11:10",
+        "12:40",
+        "14:20",
+        "15:50",
+        "17:30",
+        "19:00",
+        "20:30",
+        "22:10",
+        "22:30",
+        "22:50",
+        "23:30"
+      ]
+    },
+    {
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
+      "version": "一般場次",
+      "times": [
+        "12:10",
+        "15:20",
+        "18:30",
+        "21:40"
+      ]
+    },
+    {
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "沙丘：第三部",
+      "version": "高寮大劫 片長：123分 13：15 20：05 01：30 其他戲院(86)",
+      "times": [
+        "00:10",
+        "01:40",
+        "08:40",
+        "10:00",
+        "11:30",
+        "12:50",
+        "14:20",
+        "15:40",
+        "17:10",
+        "18:30",
+        "20:00",
+        "21:20"
+      ]
+    },
+    {
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "高寮大劫",
+      "version": "一般場次",
+      "times": [
+        "01:30",
+        "13:15",
+        "20:05"
+      ]
+    },
+    {
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "飢餓遊戲：黎明收割",
+      "version": "青春豬頭少年不會夢到親愛好朋友 片長：118分 09：20 其他戲院(4)",
+      "times": [
+        "01:00",
+        "18:50"
+      ]
+    },
+    {
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "青春豬頭少年不會夢到親愛好朋友",
+      "version": "一般場次",
+      "times": [
+        "09:20"
+      ]
+    },
+    {
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "劇場版 來自深淵：覺醒的神祕",
+      "version": "晚窒息 片長：96分 11：45 其他戲院(24)",
+      "times": [
+        "11:35"
+      ]
+    },
+    {
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "晚窒息",
       "version": "一般場次",
       "times": [
         "11:45"
@@ -437,571 +309,497 @@
     },
     {
       "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "角落小夥伴電影版：從天而降的雲之冒險",
-      "version": "門當父不對之親家駕到 片長：105分 11：30 其他戲院(75)",
+      "date": "2026-12-16",
+      "movie": "暴雪",
+      "version": "哥吉拉-0.0 片長：135分 17：30 其他戲院(67)",
       "times": [
-        "12:05"
+        "15:40"
       ]
     },
     {
       "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "門當父不對之親家駕到",
-      "version": "一般場次",
-      "times": [
-        "11:30"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "劇場版 來自深淵：覺醒的神祕",
-      "version": "悲傷熱帶 片長：107分 13：25 其他戲院(40)",
-      "times": [
-        "11:40"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "悲傷熱帶",
-      "version": "一般場次",
-      "times": [
-        "13:25"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "庫洛魔法使 劇場版：被封印的卡片",
-      "version": "戴帽子的貓 片長：107分 國語版 15：30 其他戲院(81)",
-      "times": [
-        "15:30"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "戴帽子的貓",
-      "version": "一般場次",
-      "times": [
-        "15:30"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "戴帽子的貓",
-      "version": "黑球 片長：160分 21：55 其他戲院(16)",
-      "times": [
-        "19:20"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "黑球",
-      "version": "一般場次",
-      "times": [
-        "21:55"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "深淵之上",
-      "version": "重返巔峰北壁 片長：89分 11：30 其他戲院(10)",
-      "times": [
-        "17:35"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "重返巔峰北壁",
-      "version": "一般場次",
-      "times": [
-        "11:30"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "青春豬頭少年不會夢到親愛好朋友",
-      "version": "名偵探柯南 第30號殺人事件 片長：93分 18：00 其他戲院(54)",
-      "times": [
-        "15:45"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "名偵探柯南 第30號殺人事件",
-      "version": "一般場次",
-      "times": [
-        "18:00"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "高寮大劫",
-      "version": "飢餓遊戲：黎明收割 片長：158分 Gold Class 12：45 18：45 其他戲院(82)",
-      "times": [
-        "11:45",
-        "14:35",
-        "16:00",
-        "17:20",
-        "20:15",
-        "22:00",
-        "23:00"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "飢餓遊戲：黎明收割",
-      "version": "一般場次",
-      "times": [
-        "12:45",
-        "18:45"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "高寮大劫",
-      "version": "飢餓遊戲：黎明收割 片長：158分 TITAN廳 14：10 其他戲院(82)",
-      "times": [
-        "19:30",
-        "21:55"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
-      "movie": "飢餓遊戲：黎明收割",
-      "version": "一般場次",
-      "times": [
-        "14:10"
-      ]
-    },
-    {
-      "cinema_id": "tiger-city",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "movie": "哥吉拉-0.0",
-      "version": "神隱少女 片長：125分 TITAN廳 17：05 其他戲院(76)",
+      "version": "一般場次",
       "times": [
-        "11:35"
+        "17:30"
       ]
     },
     {
       "cinema_id": "tiger-city",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "movie": "袒裎相見",
+      "version": "角落小夥伴電影版：從天而降的雲之冒險 片長：100分 國語版 09：20 其他戲院(5)",
+      "times": [
+        "21:45"
+      ]
+    },
+    {
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "角落小夥伴電影版：從天而降的雲之冒險",
+      "version": "一般場次",
+      "times": [
+        "09:20"
+      ]
+    },
+    {
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "南國再見，南國",
+      "version": "神隱少女 片長：125分 日語版 16：10 其他戲院(60)",
+      "times": [
+        "09:25"
+      ]
+    },
+    {
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
       "movie": "神隱少女",
       "version": "一般場次",
       "times": [
-        "17:05"
+        "16:10"
       ]
     },
     {
-      "cinema_id": "sunrise",
-      "date": "2026-12-15",
-      "movie": "沙丘：第三部 Dune: Part Three",
-      "version": "一般場次",
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "歡迎光臨魔法秘境",
+      "version": "復仇者聯盟5 片長：151分 Gold Class 12：00 15：30 22：30 02：00 其他戲院(87)",
       "times": [
-        "00:00",
-        "00:30",
-        "01:20",
-        "15:00",
-        "16:10",
-        "17:00",
-        "18:00",
-        "18:30",
-        "19:10",
-        "20:10",
-        "21:00",
-        "21:30",
-        "22:10",
-        "23:10"
+        "13:40"
       ]
     },
     {
-      "cinema_id": "sunrise",
-      "date": "2026-12-15",
-      "movie": "高寮大劫 Kaohsiung Breakout",
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
       "version": "一般場次",
       "times": [
-        "01:20",
-        "10:00",
-        "13:00",
-        "15:40",
-        "17:00",
-        "19:40",
-        "20:50",
-        "22:30",
-        "23:40"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-15",
-      "movie": "暴雪 Snowfall",
-      "version": "一般場次",
-      "times": [
-        "00:00",
-        "10:00",
-        "12:30",
-        "14:50",
-        "19:30",
-        "21:40"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-15",
-      "movie": "飢餓遊戲：黎明收割 The Hunger Games: Sunrise on the Reaping",
-      "version": "一般場次",
-      "times": [
-        "01:10",
-        "10:00",
-        "13:10",
-        "16:20",
-        "19:30",
-        "22:40"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-15",
-      "movie": "哥吉拉-0.0 Godzilla Minus Zero",
-      "version": "一般場次",
-      "times": [
-        "10:50",
-        "19:00",
-        "22:10"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-15",
-      "movie": "神隱少女 SPIRITED AWAY",
-      "version": "一般場次",
-      "times": [
-        "10:10",
-        "15:30"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-15",
-      "movie": "你與花火與約定 You, Fireworks, and Our Promise",
-      "version": "一般場次",
-      "times": [
-        "10:30",
-        "13:30",
-        "16:30"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-15",
-      "movie": "我就是洛基 I Play Rocky",
-      "version": "一般場次",
-      "times": [
-        "10:50",
-        "13:40",
-        "19:00",
-        "21:40"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-15",
-      "movie": "戴帽子的貓 The Cat in the Hat",
-      "version": "一般場次",
-      "times": [
-        "10:20",
-        "12:30",
-        "14:40",
-        "16:50"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-15",
-      "movie": "暴戾夜2 Violent Night 2",
-      "version": "一般場次",
-      "times": [
-        "10:50",
-        "13:20",
-        "16:20"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-15",
-      "movie": "歡迎光臨魔法秘境 Hexed",
-      "version": "一般場次",
-      "times": [
-        "12:20",
-        "13:10",
-        "14:40",
-        "18:30"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-15",
-      "movie": "沙丘：第三部 11/13(五)起 開放預售",
-      "version": "一般場次",
-      "times": [
-        "00:10",
-        "15:40",
-        "18:30",
-        "19:30",
-        "21:20",
+        "02:00",
+        "12:00",
+        "15:30",
         "22:30"
       ]
     },
     {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-15",
-      "movie": "飢餓遊戲：黎明收割 The Hunger Games: Sunrise on the Reaping",
-      "version": "一般場次",
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
+      "version": "沙丘：第三部 片長：150分 Gold Class 10：00 13：30 19：00 00：00 其他戲院(91)",
       "times": [
-        "10:30",
-        "13:30",
-        "16:30",
-        "19:20",
-        "22:20"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-15",
-      "movie": "高寮大劫 Kaohsiung Breakout",
-      "version": "一般場次",
-      "times": [
-        "00:20",
-        "10:00",
-        "12:20",
-        "14:40",
         "17:00",
-        "19:20",
-        "21:50"
+        "20:30"
       ]
     },
     {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-15",
-      "movie": "歡迎光臨魔法秘境 Hexed",
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "沙丘：第三部",
       "version": "一般場次",
       "times": [
-        "10:10",
-        "14:40"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-15",
-      "movie": "戴帽子的貓 The Cat in the Hat",
-      "version": "一般場次",
-      "times": [
-        "10:10",
-        "14:30",
-        "18:50"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-15",
-      "movie": "門當父不對之親家駕到 Focker-In-Law",
-      "version": "一般場次",
-      "times": [
-        "12:20",
-        "16:40",
-        "21:00"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-15",
-      "movie": "暴戾夜2 Violent Night 2",
-      "version": "一般場次",
-      "times": [
-        "00:30",
-        "11:40",
-        "13:50",
-        "16:00",
-        "20:10",
-        "22:20"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-15",
-      "movie": "神隱少女 Spirited Away",
-      "version": "一般場次",
-      "times": [
-        "12:20",
-        "16:50"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-15",
-      "movie": "名偵探柯南 第30號殺人事件 Detective Conan: The Counterfeit Case of Ultra 30",
-      "version": "一般場次",
-      "times": [
-        "11:50",
-        "18:10"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-15",
-      "movie": "深淵之上 Above the Below",
-      "version": "一般場次",
-      "times": [
+        "00:00",
         "10:00",
-        "13:50",
-        "23:10"
+        "13:30",
+        "19:00"
       ]
     },
     {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-15",
-      "movie": "劇場版 來自深淵：覺醒的神秘 Made in Abyss: Awakening Mystery",
-      "version": "一般場次",
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
+      "version": "沙丘：第三部 片長：150分 TITAN廳 13：40 22：50 其他戲院(91)",
       "times": [
-        "10:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "劇場版 排球少年!! 垃圾場的決戰",
-      "version": "4DX 日語",
-      "times": [
-        "10:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "哥吉拉-0.0 黑白版",
-      "version": "數位 日語",
-      "times": [
-        "10:00",
-        "16:40",
-        "21:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "高寮大劫",
-      "version": "數位 國語",
-      "times": [
-        "10:00",
-        "11:00",
-        "12:30",
-        "13:25",
-        "15:50",
-        "18:15",
-        "20:40",
-        "23:05"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "數位 國語",
-      "times": [
-        "10:00",
-        "15:30",
-        "17:40"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "神隱少女",
-      "version": "數位 日語",
-      "times": [
-        "10:20",
-        "12:45",
-        "15:10",
-        "19:20"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "飢餓遊戲：黎明收割",
-      "version": "SCREENX 英語",
-      "times": [
-        "10:20"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "與達賴喇嘛談心：尋找幸福的智慧",
-      "version": "數位 英語",
-      "times": [
-        "10:20"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "哥吉拉-0.0",
-      "version": "DVA 日語",
-      "times": [
-        "10:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "數位 英語",
-      "times": [
-        "10:40",
-        "12:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "名偵探柯南 第30號殺人事件",
-      "version": "數位 日語",
-      "times": [
-        "10:40",
-        "12:40",
-        "14:40",
-        "19:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "屍變終夜",
-      "version": "數位 法語",
-      "times": [
-        "11:00",
-        "15:20",
+        "02:00",
+        "10:30",
+        "16:30",
         "19:40"
       ]
     },
     {
+      "cinema_id": "tiger-city",
+      "date": "2026-12-16",
+      "movie": "沙丘：第三部",
+      "version": "一般場次",
+      "times": [
+        "13:40",
+        "22:50"
+      ]
+    },
+    {
+      "cinema_id": "sunrise",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟：末日崛起 Avengers: Doomsday",
+      "version": "一般場次",
+      "times": [
+        "01:20",
+        "09:00",
+        "15:50",
+        "19:00"
+      ]
+    },
+    {
+      "cinema_id": "sunrise",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟：末日崛起 Avengers: Doomsday",
+      "version": "一般場次",
+      "times": [
+        "00:40",
+        "10:00",
+        "10:50",
+        "12:00",
+        "13:00",
+        "13:30",
+        "14:00",
+        "14:30",
+        "15:10",
+        "16:30",
+        "17:10",
+        "17:30",
+        "18:20",
+        "19:40",
+        "20:20",
+        "20:40",
+        "21:30",
+        "22:10",
+        "22:30",
+        "23:00",
+        "23:30"
+      ]
+    },
+    {
+      "cinema_id": "sunrise",
+      "date": "2026-12-16",
+      "movie": "沙丘：第三部 Dune: Part Three",
+      "version": "一般場次",
+      "times": [
+        "00:00",
+        "01:10",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "13:30",
+        "14:00",
+        "15:00",
+        "16:10",
+        "16:30",
+        "17:00",
+        "18:00",
+        "19:10",
+        "19:30",
+        "20:00",
+        "21:00",
+        "22:20",
+        "23:00"
+      ]
+    },
+    {
+      "cinema_id": "sunrise",
+      "date": "2026-12-16",
+      "movie": "高寮大劫 Kaohsiung Breakout",
+      "version": "一般場次",
+      "times": [
+        "01:20",
+        "13:20",
+        "16:20",
+        "19:20",
+        "22:20"
+      ]
+    },
+    {
+      "cinema_id": "sunrise",
+      "date": "2026-12-16",
+      "movie": "暴雪 Snowfall",
+      "version": "一般場次",
+      "times": [
+        "01:20",
+        "10:00",
+        "12:30",
+        "23:30"
+      ]
+    },
+    {
+      "cinema_id": "sunrise",
+      "date": "2026-12-16",
+      "movie": "飢餓遊戲：黎明收割 The Hunger Games: Sunrise on the Reaping",
+      "version": "一般場次",
+      "times": [
+        "10:10"
+      ]
+    },
+    {
+      "cinema_id": "sunrise",
+      "date": "2026-12-16",
+      "movie": "哥吉拉-0.0 Godzilla Minus Zero",
+      "version": "一般場次",
+      "times": [
+        "10:20"
+      ]
+    },
+    {
+      "cinema_id": "sunrise",
+      "date": "2026-12-16",
+      "movie": "神隱少女 SPIRITED AWAY",
+      "version": "一般場次",
+      "times": [
+        "10:10"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟：末日崛起 12/2(三)起 開放預售",
+      "version": "一般場次",
+      "times": [
+        "00:10",
+        "10:10",
+        "11:00",
+        "12:10",
+        "13:20",
+        "14:00",
+        "15:10",
+        "16:30",
+        "17:00",
+        "18:10",
+        "19:30",
+        "20:00",
+        "21:10",
+        "22:30",
+        "23:00"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-16",
+      "movie": "沙丘：第三部 11/13(五)起 開放預售",
+      "version": "一般場次",
+      "times": [
+        "00:10",
+        "01:00",
+        "10:00",
+        "12:50",
+        "15:40",
+        "16:30",
+        "18:30",
+        "19:20",
+        "21:20",
+        "22:10"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-16",
+      "movie": "歡迎光臨魔法秘境 Hexed",
+      "version": "一般場次",
+      "times": [
+        "10:00",
+        "14:20"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-16",
+      "movie": "戴帽子的貓 The Cat in the Hat",
+      "version": "一般場次",
+      "times": [
+        "12:10"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-16",
+      "movie": "門當父不對之親家駕到 Focker-In-Law",
+      "version": "一般場次",
+      "times": [
+        "10:00"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-16",
+      "movie": "神隱少女 Spirited Away",
+      "version": "一般場次",
+      "times": [
+        "10:00"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-16",
+      "movie": "飢餓遊戲：黎明收割 The Hunger Games: Sunrise on the Reaping",
+      "version": "一般場次",
+      "times": [
+        "12:20",
+        "17:40"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-16",
+      "movie": "高寮大劫 Kaohsiung Breakout",
+      "version": "一般場次",
+      "times": [
+        "01:10",
+        "15:20",
+        "20:40"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-16",
+      "movie": "暴戾夜2 Violent Night 2",
+      "version": "一般場次",
+      "times": [
+        "23:00"
+      ]
+    },
+    {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "哥吉拉-0.0",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟：末日崛起",
+      "version": "SCREENX IV 英語",
+      "times": [
+        "09:00",
+        "12:10",
+        "15:20",
+        "18:30",
+        "21:40"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "高寮大劫",
+      "version": "數位 國語",
+      "times": [
+        "09:00",
+        "13:55",
+        "18:15",
+        "20:40"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟：末日崛起",
+      "version": "數位 英語",
+      "times": [
+        "09:10",
+        "10:20",
+        "10:50",
+        "11:00",
+        "11:10",
+        "11:30",
+        "12:00",
+        "13:10",
+        "13:40",
+        "14:00",
+        "14:10",
+        "14:20",
+        "15:00",
+        "16:00",
+        "16:30",
+        "16:50",
+        "17:10",
+        "17:20",
+        "17:50",
+        "19:00",
+        "19:20",
+        "19:40",
+        "20:00",
+        "20:30",
+        "20:40",
+        "21:50",
+        "22:10",
+        "22:40",
+        "23:00",
+        "23:30",
+        "23:40"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "鬼的花嫁",
+      "version": "數位 日語",
+      "times": [
+        "09:20"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "沙丘：第三部",
+      "version": "數位 英語",
+      "times": [
+        "09:20",
+        "10:50",
+        "11:20",
+        "12:10",
+        "13:45",
+        "14:15",
+        "15:00",
+        "16:40",
+        "17:10",
+        "17:50",
+        "19:50",
+        "20:20",
+        "20:40",
+        "22:45",
+        "23:15",
+        "23:30"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟：末日崛起",
+      "version": "3D 英語",
+      "times": [
+        "09:30",
+        "12:20",
+        "15:10",
+        "18:10",
+        "21:00",
+        "23:50"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "戴帽子的貓",
+      "version": "數位 國語",
+      "times": [
+        "09:40",
+        "14:50"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟：末日崛起",
+      "version": "ULTRA IV 英語",
+      "times": [
+        "09:50",
+        "12:50",
+        "18:50"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟：末日崛起",
+      "version": "DVA IV 英語",
+      "times": [
+        "10:00",
+        "16:20"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "哥吉拉-0.0 黑白版",
       "version": "數位 日語",
       "times": [
         "11:00"
@@ -1009,486 +807,296 @@
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "飢餓遊戲：黎明收割",
+      "date": "2026-12-16",
+      "movie": "我就是洛基",
       "version": "數位 英語",
       "times": [
-        "11:00",
-        "14:00",
-        "17:00",
-        "20:00",
-        "23:00"
+        "11:25"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "戴帽子的貓",
-      "version": "數位 英語",
-      "times": [
-        "11:20",
-        "15:30",
-        "19:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "世紀初戀 楊麗花",
+      "date": "2026-12-16",
+      "movie": "歡迎光臨魔法秘境",
       "version": "數位 國語",
       "times": [
-        "11:20"
+        "11:40"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "你與花火與約定",
-      "version": "數位 日語",
-      "times": [
-        "11:30",
-        "20:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "哥吉拉-0.0",
-      "version": "4DX 日語",
-      "times": [
-        "11:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "門當父不對之親家駕到",
-      "version": "數位 英語",
-      "times": [
-        "12:10",
-        "20:10"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "袒裎相見",
-      "version": "數位 英語",
-      "times": [
-        "12:10",
-        "21:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "異世界歸來的我錯過了愛情（互動式）",
-      "version": "數位 日語",
-      "times": [
-        "12:40",
-        "21:50",
-        "23:45"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "M.I.S.S.I.O.N. 歌劇般的潛入搜查官",
-      "version": "數位 日語",
-      "times": [
-        "12:50",
-        "17:10",
-        "21:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "movie": "飢餓遊戲：黎明收割",
+      "version": "數位 英語",
+      "times": [
+        "11:50",
+        "17:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "沙丘：第三部",
       "version": "DVA 英語",
       "times": [
-        "13:10"
+        "13:10",
+        "19:30",
+        "22:40"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "哥吉拉-0.0",
-      "version": "巨幕 日語",
-      "times": [
-        "13:20"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "劇場版 吉伊卡哇 人魚島的秘密",
-      "version": "數位 日語",
-      "times": [
-        "13:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "鬼的花嫁",
-      "version": "數位 日語",
-      "times": [
-        "13:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "Jim Queen：肌情四射",
-      "version": "數位 國語",
-      "times": [
-        "13:30",
-        "22:15"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "劇場版 排球少年!! 垃圾場的決戰",
-      "version": "數位 日語",
+      "date": "2026-12-16",
+      "movie": "暴戾夜2",
+      "version": "數位 英語",
       "times": [
         "13:35",
-        "17:15"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "深淵之上",
-      "version": "數位 英語",
-      "times": [
-        "14:20",
-        "18:20"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "樂園追放 心之共鳴",
-      "version": "4DX 日語",
-      "times": [
-        "14:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "泥面人",
-      "version": "數位 英語",
-      "times": [
-        "14:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "沙丘：第三部",
-      "version": "數位 英語",
-      "times": [
-        "15:00",
-        "15:20",
-        "16:40",
-        "17:40",
-        "18:00",
-        "18:20",
-        "19:40",
-        "20:40",
-        "21:00",
-        "21:20",
-        "22:40",
         "23:40"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "晚窒息",
-      "version": "數位 國語",
-      "times": [
-        "15:00",
-        "21:55",
-        "23:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "庫洛魔法使 劇場版：被封印的卡片",
+      "date": "2026-12-16",
+      "movie": "神隱少女",
       "version": "數位 日語",
       "times": [
-        "15:20"
+        "13:50",
+        "20:10"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "劇場版 來自深淵: 覺醒的神祕",
+      "date": "2026-12-16",
+      "movie": "你與花火與約定",
       "version": "數位 日語",
       "times": [
-        "15:50"
+        "15:45"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "movie": "沙丘：第三部",
-      "version": "巨幕 英語",
+      "version": "4DX 英語",
       "times": [
-        "16:00",
-        "19:00",
+        "15:50",
         "22:00"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "暴戾夜2",
-      "version": "數位 英語",
-      "times": [
-        "16:10"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "沙丘：第三部 首日首場特別場",
-      "version": "DVA 英語",
+      "date": "2026-12-16",
+      "movie": "劇場版 排球少年!! 垃圾場的決戰",
+      "version": "數位 日語",
       "times": [
         "16:20"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "哥吉拉 連映場",
+      "date": "2026-12-16",
+      "movie": "庫洛魔法使 劇場版：被封印的卡片",
       "version": "數位 日語",
       "times": [
-        "16:55"
+        "16:20"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "沙丘：第三部",
-      "version": "4DX 英語",
-      "times": [
-        "17:00",
-        "20:00",
-        "23:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "我就是洛基",
+      "date": "2026-12-16",
+      "movie": "袒裎相見",
       "version": "數位 英語",
       "times": [
-        "17:30",
-        "22:00"
+        "17:40"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "戴帽子的貓",
-      "version": "數位 國語",
+      "date": "2026-12-16",
+      "movie": "名偵探柯南 第30號殺人事件",
+      "version": "數位 日語",
       "times": [
-        "17:40",
-        "22:00"
+        "18:10"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "庫洛魔法使 劇場版：被封印的卡片",
-      "version": "數位 國語",
+      "date": "2026-12-16",
+      "movie": "M.I.S.S.I.O.N. 歌劇般的潛入搜查官",
+      "version": "數位 日語",
       "times": [
-        "19:00"
+        "20:00"
       ]
     },
     {
       "cinema_id": "station-showtime",
-      "date": "2026-12-15",
-      "movie": "沙丘：第三部",
-      "version": "DVA 英語",
-      "times": [
-        "19:20",
-        "22:20"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "暴雪",
-      "version": "屍變終夜 片長：88分 14：55 19：00 其他戲院(46)",
-      "times": [
-        "00:10",
-        "10:30",
-        "14:00",
-        "20:10"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "屍變終夜",
-      "version": "一般場次",
-      "times": [
-        "14:55",
-        "19:00"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "燕尾蝶",
-      "version": "哥吉拉-0.0 片長：135分 黑白版 13：15 23：45 其他戲院(73)",
-      "times": [
-        "14:45",
-        "22:45"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "movie": "哥吉拉-0.0",
+      "version": "數位 日語",
+      "times": [
+        "21:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "屍變終夜",
+      "version": "數位 法語",
+      "times": [
+        "22:30"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "晚窒息",
+      "version": "數位 國語",
+      "times": [
+        "22:40"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-16",
+      "movie": "Jim Queen：肌情四射",
+      "version": "數位 國語",
+      "times": [
+        "23:10"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
+      "version": "復仇者聯盟5 片長：151分 21：40 22：10 22：50 23：10 00：30 其他戲院(87)",
+      "times": [
+        "09:00",
+        "09:40",
+        "10:20",
+        "12:10",
+        "13:00",
+        "13:30",
+        "15:20",
+        "16:40",
+        "17:30",
+        "18:30",
+        "19:50",
+        "20:20"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
       "version": "一般場次",
       "times": [
-        "13:15",
+        "00:30",
+        "21:40",
+        "22:10",
+        "22:50",
+        "23:10"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
+      "version": "沙丘：第三部 片長：150分 09：30 10：10 11：05 12：20 13：55 15：10 16：45 18：00 19：35 20：50 22：25 23：40 其他戲院(91)",
+      "times": [
+        "12:40",
+        "15:50",
+        "19:00"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "沙丘：第三部",
+      "version": "一般場次",
+      "times": [
+        "09:30",
+        "10:10",
+        "11:05",
+        "12:20",
+        "13:55",
+        "15:10",
+        "16:45",
+        "18:00",
+        "19:35",
+        "20:50",
+        "22:25",
+        "23:40"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "晚窒息",
+      "version": "高寮大劫 片長：123分 13：20 00：20 其他戲院(86)",
+      "times": [
+        "13:10",
         "23:45"
       ]
     },
     {
       "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "M.I.S.S.I.O.N. 歌劇般的潛入搜查官",
-      "version": "沙丘：第三部 片長：150分 15：50 16：50 18：40 19：40 21：30 22：30 00：20 其他戲院(91)",
-      "times": [
-        "15:50",
-        "20:50"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "沙丘：第三部",
+      "date": "2026-12-16",
+      "movie": "高寮大劫",
       "version": "一般場次",
       "times": [
         "00:20",
-        "15:50",
-        "16:50",
-        "18:40",
-        "19:40",
-        "21:30",
-        "22:30"
+        "13:20"
       ]
     },
     {
       "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "高寮大劫",
-      "version": "日光 片長：100分 12：40 14：40 17：45 20：45 其他戲院(25)",
+      "date": "2026-12-16",
+      "movie": "角落小夥伴電影版：從天而降的雲之冒險",
+      "version": "排球少年!! 垃圾場的決戰 片長：100分 08：25 其他戲院(16)",
       "times": [
-        "00:15",
-        "12:55",
-        "15:20",
-        "19:35",
-        "21:55"
+        "08:15"
       ]
     },
     {
       "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "日光",
+      "date": "2026-12-16",
+      "movie": "排球少年!! 垃圾場的決戰",
       "version": "一般場次",
       "times": [
-        "12:40",
-        "14:40",
-        "17:45",
-        "20:45"
+        "08:25"
       ]
     },
     {
       "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "神隱少女",
-      "version": "晚窒息 片長：96分 10：35 15：45 21：50 其他戲院(45)",
+      "date": "2026-12-16",
+      "movie": "歡迎光臨魔法秘境",
+      "version": "你與花火與約定 片長：96分 09：05 其他戲院(23)",
       "times": [
-        "10:50",
-        "14:30",
-        "19:50"
+        "09:05"
       ]
     },
     {
       "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "晚窒息",
-      "version": "一般場次",
-      "times": [
-        "10:35",
-        "15:45",
-        "21:50"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "青春豬頭少年不會夢到親愛好朋友",
-      "version": "名偵探柯南 第30號殺人事件 片長：93分 10：45 18：50 其他戲院(49)",
-      "times": [
-        "10:30",
-        "19:30"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "名偵探柯南 第30號殺人事件",
-      "version": "一般場次",
-      "times": [
-        "10:45",
-        "18:50"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "movie": "你與花火與約定",
-      "version": "袒裎相見 片長：174分 12：30 22：15 其他戲院(28)",
-      "times": [
-        "13:00",
-        "18:15"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "袒裎相見",
       "version": "一般場次",
       "times": [
-        "12:30",
-        "22:15"
+        "09:05"
       ]
     },
     {
       "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "劇場版 來自深淵：覺醒的神祕",
-      "version": "庫洛魔法使 劇場版：被封印的卡片 國語版 11：05 其他戲院(55)",
-      "times": [
-        "12:50"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "movie": "庫洛魔法使 劇場版：被封印的卡片",
+      "version": "致遙不可及彼方的你 片長：116分 11：05 其他戲院(2)",
+      "times": [
+        "09:10"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "致遙不可及彼方的你",
       "version": "一般場次",
       "times": [
         "11:05"
@@ -1496,114 +1104,114 @@
     },
     {
       "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "庫洛魔法使 劇場版：被封印的卡片",
-      "version": "同級生 片長：61分 十週年重映 10：40 其他戲院(4)",
+      "date": "2026-12-16",
+      "movie": "名偵探柯南 第30號殺人事件",
+      "version": "飢餓遊戲：黎明收割 片長：158分 15：05 其他戲院(75)",
       "times": [
-        "17:40"
+        "11:15"
       ]
     },
     {
       "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "同級生",
-      "version": "一般場次",
-      "times": [
-        "10:40"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "排球少年!! 垃圾場的決戰",
-      "version": "致遙不可及彼方的你 片長：116分 16：45 其他戲院(9)",
-      "times": [
-        "12:15"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "致遙不可及彼方的你",
-      "version": "一般場次",
-      "times": [
-        "16:45"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "戴帽子的貓",
-      "version": "戴帽子的貓 片長：107分 英語版 17：30 其他戲院(76)",
-      "times": [
-        "10:45"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "戴帽子的貓",
-      "version": "一般場次",
-      "times": [
-        "17:30"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "歡迎光臨魔法秘境 片長：109分 英語版 22：00 其他戲院(83)",
-      "times": [
-        "10:40",
-        "16:40"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "一般場次",
-      "times": [
-        "22:00"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "暴戾夜2",
-      "version": "出賣影子的女人 片長：99分 12：45 其他戲院(7)",
-      "times": [
-        "23:15"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
-      "movie": "出賣影子的女人",
-      "version": "一般場次",
-      "times": [
-        "12:45"
-      ]
-    },
-    {
-      "cinema_id": "ifg",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "movie": "飢餓遊戲：黎明收割",
-      "version": "沙丘：第三部 片長：150分 杜比ATMOS廳 15：00 17：50 20：40 23：30 其他戲院(91)",
+      "version": "一般場次",
       "times": [
-        "12:05"
+        "15:05"
       ]
     },
     {
       "cinema_id": "ifg",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "movie": "神隱少女",
+      "version": "劇場版 來自深淵：覺醒的神祕 片長：79分 15：50 其他戲院(11)",
+      "times": [
+        "15:45"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "劇場版 來自深淵：覺醒的神祕",
+      "version": "一般場次",
+      "times": [
+        "15:50"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "哥吉拉-0.0",
+      "version": "青春豬頭少年不會夢到親愛好朋友 片長：118分 18：10 其他戲院(4)",
+      "times": [
+        "18:05"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "青春豬頭少年不會夢到親愛好朋友",
+      "version": "一般場次",
+      "times": [
+        "18:10"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "袒裎相見",
+      "version": "暴雪 片長：88分 20：40 其他戲院(40)",
+      "times": [
+        "20:30"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "暴雪",
+      "version": "一般場次",
+      "times": [
+        "20:40"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "屍變終夜",
+      "version": "日光 片長：100分 08：20 其他戲院(10)",
+      "times": [
+        "22:30"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "日光",
+      "version": "一般場次",
+      "times": [
+        "08:20"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
+      "movie": "復仇者聯盟5",
+      "version": "沙丘：第三部 片長：150分 杜比ATMOS廳 08：15 17：20 其他戲院(91)",
+      "times": [
+        "11:10",
+        "14:20",
+        "20:40",
+        "23:40"
+      ]
+    },
+    {
+      "cinema_id": "ifg",
+      "date": "2026-12-16",
       "movie": "沙丘：第三部",
       "version": "一般場次",
       "times": [
-        "15:00",
-        "17:50",
-        "20:40",
-        "23:30"
+        "08:15",
+        "17:20"
       ]
     }
   ]
