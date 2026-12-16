@@ -1,14 +1,14 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-17T01:35:37+08:00",
+  "updated_at": "2026-12-17T07:33:53+08:00",
   "data_date": "2026-12-17",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
     "top-city": "public-showtime-fallback",
     "tiger-city": "public-showtime-fallback",
-    "sunrise": "official",
-    "chin-chin": "official",
+    "sunrise": "error: HTTPError",
+    "chin-chin": "error: HTTPError",
     "station-showtime": "showtimes-api",
     "ifg": "public-showtime-fallback"
   },
@@ -438,232 +438,6 @@
       ]
     },
     {
-      "cinema_id": "sunrise",
-      "date": "2026-12-17",
-      "movie": "復仇者聯盟：末日崛起 Avengers: Doomsday",
-      "version": "一般場次",
-      "times": [
-        "01:20",
-        "09:30",
-        "12:40",
-        "15:50",
-        "19:00",
-        "22:10"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-17",
-      "movie": "復仇者聯盟：末日崛起 Avengers: Doomsday",
-      "version": "一般場次",
-      "times": [
-        "00:40",
-        "10:10",
-        "10:50",
-        "12:00",
-        "13:20",
-        "14:00",
-        "14:40",
-        "15:10",
-        "16:30",
-        "17:10",
-        "17:40",
-        "18:20",
-        "19:40",
-        "20:20",
-        "20:40",
-        "21:30",
-        "22:30",
-        "23:00",
-        "23:30"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-17",
-      "movie": "沙丘：第三部 Dune: Part Three",
-      "version": "一般場次",
-      "times": [
-        "00:00",
-        "01:20",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "13:30",
-        "14:10",
-        "15:00",
-        "16:00",
-        "16:30",
-        "17:10",
-        "18:00",
-        "19:10",
-        "19:30",
-        "20:10",
-        "21:00",
-        "22:20",
-        "23:10"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-17",
-      "movie": "高寮大劫 Kaohsiung Breakout",
-      "version": "一般場次",
-      "times": [
-        "01:20",
-        "13:20",
-        "16:20",
-        "19:20",
-        "22:20"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-17",
-      "movie": "暴雪 Snowfall",
-      "version": "一般場次",
-      "times": [
-        "01:20",
-        "10:00",
-        "12:30",
-        "23:30"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-17",
-      "movie": "飢餓遊戲：黎明收割 The Hunger Games: Sunrise on the Reaping",
-      "version": "一般場次",
-      "times": [
-        "10:10"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-17",
-      "movie": "哥吉拉-0.0 Godzilla Minus Zero",
-      "version": "一般場次",
-      "times": [
-        "10:20"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-17",
-      "movie": "神隱少女 SPIRITED AWAY",
-      "version": "一般場次",
-      "times": [
-        "10:10"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-17",
-      "movie": "復仇者聯盟：末日崛起 12/2(三)起 開放預售",
-      "version": "一般場次",
-      "times": [
-        "00:10",
-        "10:10",
-        "11:00",
-        "12:10",
-        "13:20",
-        "14:00",
-        "15:10",
-        "16:30",
-        "17:00",
-        "18:10",
-        "19:30",
-        "20:30",
-        "21:10",
-        "22:30",
-        "23:00"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-17",
-      "movie": "沙丘：第三部 11/13(五)起 開放預售",
-      "version": "一般場次",
-      "times": [
-        "00:10",
-        "01:00",
-        "10:00",
-        "12:50",
-        "15:40",
-        "16:30",
-        "18:30",
-        "19:20",
-        "21:20",
-        "22:10"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-17",
-      "movie": "歡迎光臨魔法秘境 Hexed",
-      "version": "一般場次",
-      "times": [
-        "10:00",
-        "14:20"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-17",
-      "movie": "戴帽子的貓 The Cat in the Hat",
-      "version": "一般場次",
-      "times": [
-        "12:10"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-17",
-      "movie": "門當父不對之親家駕到 Focker-In-Law",
-      "version": "一般場次",
-      "times": [
-        "10:00"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-17",
-      "movie": "神隱少女 Spirited Away",
-      "version": "一般場次",
-      "times": [
-        "10:00"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-17",
-      "movie": "飢餓遊戲：黎明收割 The Hunger Games: Sunrise on the Reaping",
-      "version": "一般場次",
-      "times": [
-        "12:20",
-        "17:30"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-17",
-      "movie": "高寮大劫 Kaohsiung Breakout",
-      "version": "一般場次",
-      "times": [
-        "23:20"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-17",
-      "movie": "暴戾夜2 Violent Night 2",
-      "version": "一般場次",
-      "times": [
-        "15:20"
-      ]
-    },
-    {
       "cinema_id": "station-showtime",
       "date": "2026-12-17",
       "movie": "飢餓遊戲：黎明收割",
@@ -672,6 +446,16 @@
         "00:20",
         "11:50",
         "17:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-17",
+      "movie": "晚窒息",
+      "version": "數位 國語",
+      "times": [
+        "00:40",
+        "22:40"
       ]
     },
     {
@@ -718,16 +502,6 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-17",
-      "movie": "晚窒息",
-      "version": "數位 國語",
-      "times": [
-        "00:40",
-        "22:40"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-17",
       "movie": "復仇者聯盟：末日崛起",
       "version": "SCREENX IV 英語",
       "times": [
@@ -742,19 +516,6 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-17",
-      "movie": "高寮大劫",
-      "version": "數位 國語",
-      "times": [
-        "01:00",
-        "09:00",
-        "13:55",
-        "18:15",
-        "20:40"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-17",
       "movie": "復仇者聯盟：末日崛起",
       "version": "ULTRA IV 英語",
       "times": [
@@ -763,6 +524,19 @@
         "12:50",
         "18:50",
         "22:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-17",
+      "movie": "高寮大劫",
+      "version": "數位 國語",
+      "times": [
+        "01:00",
+        "09:00",
+        "13:55",
+        "18:15",
+        "20:40"
       ]
     },
     {
