@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-18T04:52:52+08:00",
+  "updated_at": "2026-12-18T07:59:57+08:00",
   "data_date": "2026-12-18",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -740,6 +740,17 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-18",
+      "movie": "晚窒息",
+      "version": "數位 國語",
+      "times": [
+        "00:40",
+        "14:15",
+        "23:40"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-18",
       "movie": "復仇者聯盟：末日崛起",
       "version": "數位 英語",
       "times": [
@@ -773,17 +784,6 @@
         "22:40",
         "23:00",
         "23:30",
-        "23:40"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-18",
-      "movie": "晚窒息",
-      "version": "數位 國語",
-      "times": [
-        "00:40",
-        "14:15",
         "23:40"
       ]
     },
@@ -848,6 +848,29 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-18",
+      "movie": "復仇者聯盟：末日崛起",
+      "version": "3D 英語",
+      "times": [
+        "09:30",
+        "12:20",
+        "15:10",
+        "18:10",
+        "21:00",
+        "23:50"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-18",
+      "movie": "鬼的花嫁",
+      "version": "數位 日語",
+      "times": [
+        "09:30"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-18",
       "movie": "沙丘：第三部",
       "version": "數位 英語",
       "times": [
@@ -867,29 +890,6 @@
         "22:00",
         "23:00",
         "23:40"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-18",
-      "movie": "鬼的花嫁",
-      "version": "數位 日語",
-      "times": [
-        "09:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-18",
-      "movie": "復仇者聯盟：末日崛起",
-      "version": "3D 英語",
-      "times": [
-        "09:30",
-        "12:20",
-        "15:10",
-        "18:10",
-        "21:00",
-        "23:50"
       ]
     },
     {
