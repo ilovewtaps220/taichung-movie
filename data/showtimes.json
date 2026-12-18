@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-18T12:22:46+08:00",
+  "updated_at": "2026-12-18T18:41:36+08:00",
   "data_date": "2026-12-18",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -683,19 +683,6 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-18",
-      "movie": "高寮大劫",
-      "version": "數位 國語",
-      "times": [
-        "09:00",
-        "13:55",
-        "18:15",
-        "20:40",
-        "23:05"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-18",
       "movie": "復仇者聯盟：末日崛起",
       "version": "SCREENX IV 英語",
       "times": [
@@ -704,6 +691,19 @@
         "15:20",
         "18:30",
         "21:40"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-18",
+      "movie": "高寮大劫",
+      "version": "數位 國語",
+      "times": [
+        "09:00",
+        "13:55",
+        "18:15",
+        "20:40",
+        "23:05"
       ]
     },
     {
