@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-20T05:51:41+08:00",
+  "updated_at": "2026-12-20T08:16:15+08:00",
   "data_date": "2026-12-20",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -693,9 +693,63 @@
       "cinema_id": "station-showtime",
       "date": "2026-12-20",
       "movie": "復仇者聯盟：末日崛起",
+      "version": "SCREENX IV 英語",
+      "times": [
+        "08:20",
+        "11:30",
+        "15:30",
+        "19:00",
+        "22:10"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-20",
+      "movie": "歡迎光臨魔法秘境",
+      "version": "數位 國語",
+      "times": [
+        "08:30"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-20",
+      "movie": "沙丘：第三部",
+      "version": "數位 英語",
+      "times": [
+        "08:50",
+        "10:20",
+        "11:10",
+        "11:40",
+        "13:10",
+        "14:00",
+        "14:30",
+        "16:00",
+        "16:50",
+        "17:20",
+        "18:50",
+        "19:40",
+        "20:10",
+        "21:40",
+        "22:30",
+        "23:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-20",
+      "movie": "鬼的花嫁",
+      "version": "數位 日語",
+      "times": [
+        "08:50"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-20",
+      "movie": "復仇者聯盟：末日崛起",
       "version": "DVA IV 英語",
       "times": [
-        "00:10",
         "09:00",
         "15:20"
       ]
@@ -703,11 +757,36 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-20",
-      "movie": "沙丘：第三部",
-      "version": "4DX 英語",
+      "movie": "復仇者聯盟：末日崛起",
+      "version": "ULTRA IV 英語",
       "times": [
-        "00:20",
-        "15:00"
+        "09:10",
+        "12:00",
+        "18:00",
+        "21:10"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-20",
+      "movie": "我就是洛基",
+      "version": "數位 英語",
+      "times": [
+        "09:20"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-20",
+      "movie": "復仇者聯盟：末日崛起",
+      "version": "3D 英語",
+      "times": [
+        "09:20",
+        "12:10",
+        "15:00",
+        "17:50",
+        "20:40",
+        "23:30"
       ]
     },
     {
@@ -716,8 +795,6 @@
       "movie": "復仇者聯盟：末日崛起",
       "version": "數位 英語",
       "times": [
-        "00:20",
-        "00:40",
         "09:30",
         "10:00",
         "10:20",
@@ -749,107 +826,6 @@
         "22:50",
         "23:20",
         "23:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-20",
-      "movie": "暴戾夜2",
-      "version": "數位 英語",
-      "times": [
-        "01:00",
-        "22:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-20",
-      "movie": "復仇者聯盟：末日崛起",
-      "version": "SCREENX IV 英語",
-      "times": [
-        "01:10",
-        "08:20",
-        "11:30",
-        "15:30",
-        "19:00",
-        "22:10"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-20",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "數位 國語",
-      "times": [
-        "08:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-20",
-      "movie": "鬼的花嫁",
-      "version": "數位 日語",
-      "times": [
-        "08:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-20",
-      "movie": "沙丘：第三部",
-      "version": "數位 英語",
-      "times": [
-        "08:50",
-        "10:20",
-        "11:10",
-        "11:40",
-        "13:10",
-        "14:00",
-        "14:30",
-        "16:00",
-        "16:50",
-        "17:20",
-        "18:50",
-        "19:40",
-        "20:10",
-        "21:40",
-        "22:30",
-        "23:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-20",
-      "movie": "復仇者聯盟：末日崛起",
-      "version": "ULTRA IV 英語",
-      "times": [
-        "09:10",
-        "12:00",
-        "18:00",
-        "21:10"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-20",
-      "movie": "復仇者聯盟：末日崛起",
-      "version": "3D 英語",
-      "times": [
-        "09:20",
-        "12:10",
-        "15:00",
-        "17:50",
-        "20:40",
-        "23:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-20",
-      "movie": "我就是洛基",
-      "version": "數位 英語",
-      "times": [
-        "09:20"
       ]
     },
     {
@@ -947,6 +923,15 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-20",
+      "movie": "沙丘：第三部",
+      "version": "4DX 英語",
+      "times": [
+        "15:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-20",
       "movie": "晚窒息",
       "version": "數位 國語",
       "times": [
@@ -997,6 +982,15 @@
       "version": "數位 日語",
       "times": [
         "20:20"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-20",
+      "movie": "暴戾夜2",
+      "version": "數位 英語",
+      "times": [
+        "22:50"
       ]
     },
     {
