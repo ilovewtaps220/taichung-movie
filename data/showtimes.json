@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-20T13:25:48+08:00",
+  "updated_at": "2026-12-20T18:58:52+08:00",
   "data_date": "2026-12-20",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -528,7 +528,6 @@
       "movie": "暴雪 Snowfall",
       "version": "一般場次",
       "times": [
-        "01:20",
         "10:00",
         "23:30"
       ]
@@ -558,15 +557,6 @@
       "version": "一般場次",
       "times": [
         "10:10"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-20",
-      "movie": "歡迎光臨魔法秘境 Hexed",
-      "version": "一般場次",
-      "times": [
-        "12:30"
       ]
     },
     {
@@ -702,15 +692,6 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-20",
-      "movie": "鬼的花嫁",
-      "version": "數位 日語",
-      "times": [
-        "08:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-20",
       "movie": "沙丘：第三部",
       "version": "數位 英語",
       "times": [
@@ -730,6 +711,15 @@
         "21:40",
         "22:30",
         "23:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-20",
+      "movie": "鬼的花嫁",
+      "version": "數位 日語",
+      "times": [
+        "08:50"
       ]
     },
     {
@@ -911,20 +901,20 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-20",
-      "movie": "沙丘：第三部",
-      "version": "4DX 英語",
-      "times": [
-        "15:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-20",
       "movie": "晚窒息",
       "version": "數位 國語",
       "times": [
         "15:00",
         "23:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-20",
+      "movie": "沙丘：第三部",
+      "version": "4DX 英語",
+      "times": [
+        "15:00"
       ]
     },
     {
