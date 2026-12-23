@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-23T11:27:57+08:00",
+  "updated_at": "2026-12-23T18:38:29+08:00",
   "data_date": "2026-12-23",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -528,7 +528,7 @@
     {
       "cinema_id": "chin-chin",
       "date": "2026-12-23",
-      "movie": "復仇者聯盟：末日崛起 12/2(三)起 開放預售",
+      "movie": "復仇者聯盟：末日崛起 Avengers: Doomsday",
       "version": "一般場次",
       "times": [
         "00:10",
@@ -587,15 +587,6 @@
     {
       "cinema_id": "chin-chin",
       "date": "2026-12-23",
-      "movie": "門當父不對之親家駕到 Focker-In-Law",
-      "version": "一般場次",
-      "times": [
-        "10:00"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-23",
       "movie": "神隱少女 Spirited Away",
       "version": "一般場次",
       "times": [
@@ -632,6 +623,28 @@
       ]
     },
     {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-23",
+      "movie": "門當父不對之親家駕到 Focker-In-Law",
+      "version": "一般場次",
+      "times": [
+        "10:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-23",
+      "movie": "高寮大劫",
+      "version": "數位 國語",
+      "times": [
+        "09:00",
+        "13:55",
+        "18:15",
+        "20:40",
+        "23:10"
+      ]
+    },
+    {
       "cinema_id": "station-showtime",
       "date": "2026-12-23",
       "movie": "沙丘：第三部",
@@ -658,20 +671,7 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-23",
-      "movie": "高寮大劫",
-      "version": "數位 國語",
-      "times": [
-        "09:00",
-        "13:55",
-        "18:15",
-        "20:40",
-        "23:10"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-23",
-      "movie": "復仇者聯盟：末日崛起 彩蛋版",
+      "movie": "復仇者聯盟：末日崛起",
       "version": "3D 英語",
       "times": [
         "09:10",
@@ -685,24 +685,11 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-23",
-      "movie": "復仇者聯盟：末日崛起 彩蛋版",
+      "movie": "復仇者聯盟：末日崛起",
       "version": "SCREENX IV 英語",
       "times": [
         "09:20",
-        "12:15",
-        "15:10",
-        "18:05",
-        "21:00",
-        "23:55"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-23",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "數位 國語",
-      "times": [
-        "09:20"
+        "12:15"
       ]
     },
     {
@@ -727,18 +714,25 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-23",
-      "movie": "復仇者聯盟：末日崛起 彩蛋版",
-      "version": "DVA IV 英語",
+      "movie": "歡迎光臨魔法秘境",
+      "version": "數位 國語",
       "times": [
-        "09:30",
-        "15:30",
-        "21:20"
+        "09:20"
       ]
     },
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-23",
-      "movie": "復仇者聯盟：末日崛起 彩蛋版",
+      "movie": "復仇者聯盟：末日崛起",
+      "version": "DVA IV 英語",
+      "times": [
+        "09:30"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-23",
+      "movie": "復仇者聯盟：末日崛起",
       "version": "數位 英語",
       "times": [
         "09:40",
@@ -835,12 +829,10 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-23",
-      "movie": "復仇者聯盟：末日崛起 彩蛋版",
+      "movie": "復仇者聯盟：末日崛起",
       "version": "ULTRA IV 英語",
       "times": [
-        "13:05",
-        "16:00",
-        "18:55"
+        "13:05"
       ]
     },
     {
@@ -865,6 +857,18 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-23",
+      "movie": "復仇者聯盟：末日崛起 彩蛋版",
+      "version": "SCREENX IV 英語",
+      "times": [
+        "15:10",
+        "18:05",
+        "21:00",
+        "23:55"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-23",
       "movie": "毒境突圍",
       "version": "數位 英語",
       "times": [
@@ -875,10 +879,30 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-23",
+      "movie": "復仇者聯盟：末日崛起 彩蛋版",
+      "version": "DVA IV 英語",
+      "times": [
+        "15:30",
+        "21:20"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-23",
       "movie": "你與花火與約定",
       "version": "數位 日語",
       "times": [
         "15:40"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-23",
+      "movie": "復仇者聯盟：末日崛起 彩蛋版",
+      "version": "ULTRA IV 英語",
+      "times": [
+        "16:00",
+        "18:55"
       ]
     },
     {
