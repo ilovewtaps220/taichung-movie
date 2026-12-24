@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-24T10:33:20+08:00",
+  "updated_at": "2026-12-24T17:20:54+08:00",
   "data_date": "2026-12-24",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -162,7 +162,7 @@
       "cinema_id": "top-city",
       "date": "2026-12-24",
       "movie": "歡迎光臨魔法秘境",
-      "version": "哥吉拉-0.0 片長：135分 11：30 其他戲院(63)",
+      "version": "哥吉拉-0.0 片長：135分 11：30 其他戲院(64)",
       "times": [
         "09:10"
       ]
@@ -627,15 +627,6 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-24",
-      "movie": "我就是洛基",
-      "version": "數位 英語",
-      "times": [
-        "09:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-24",
       "movie": "復仇者聯盟：末日崛起",
       "version": "數位 英語",
       "times": [
@@ -674,6 +665,15 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-24",
+      "movie": "我就是洛基",
+      "version": "數位 英語",
+      "times": [
+        "09:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-24",
       "movie": "沙丘：第三部",
       "version": "數位 英語",
       "times": [
@@ -698,8 +698,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-24",
-      "movie": "鬼的花嫁",
-      "version": "數位 日語",
+      "movie": "戴帽子的貓",
+      "version": "數位 國語",
       "times": [
         "09:20"
       ]
@@ -707,8 +707,8 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-24",
-      "movie": "戴帽子的貓",
-      "version": "數位 國語",
+      "movie": "鬼的花嫁",
+      "version": "數位 日語",
       "times": [
         "09:20"
       ]
@@ -1132,7 +1132,7 @@
       "cinema_id": "ifg",
       "date": "2026-12-24",
       "movie": "哥吉拉-0.0",
-      "version": "情慾下的自尊：慟哭 片長：89分 10：00 其他戲院(12)",
+      "version": "情慾下的自尊：慟哭 片長：89分 10：00 其他戲院(9)",
       "times": [
         "18:00"
       ]
