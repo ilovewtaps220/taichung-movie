@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-25T00:40:40+08:00",
+  "updated_at": "2026-12-25T05:30:50+08:00",
   "data_date": "2026-12-25",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -422,7 +422,7 @@
     {
       "cinema_id": "sunrise",
       "date": "2026-12-25",
-      "movie": "復仇者聯盟：末日崛起 Avengers: Doomsday",
+      "movie": "復仇者聯盟：末日崛起(INFINITY VISION 彩蛋版) Avengers: Doomsday(INFINITY VISION 彩蛋版)",
       "version": "一般場次",
       "times": [
         "09:30",
@@ -435,7 +435,7 @@
     {
       "cinema_id": "sunrise",
       "date": "2026-12-25",
-      "movie": "復仇者聯盟：末日崛起 Avengers: Doomsday",
+      "movie": "復仇者聯盟：末日崛起(彩蛋版) Avengers: Doomsday",
       "version": "一般場次",
       "times": [
         "00:40",
