@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-25T05:30:50+08:00",
+  "updated_at": "2026-12-25T09:47:47+08:00",
   "data_date": "2026-12-25",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -549,7 +549,7 @@
     {
       "cinema_id": "chin-chin",
       "date": "2026-12-25",
-      "movie": "復仇者聯盟：末日崛起 Avengers: Doomsday",
+      "movie": "復仇者聯盟：末日崛起 彩蛋版 Avengers: Doomsday",
       "version": "一般場次",
       "times": [
         "00:10",
@@ -649,42 +649,6 @@
       "cinema_id": "station-showtime",
       "date": "2026-12-25",
       "movie": "沙丘：第三部",
-      "version": "DVA 英語",
-      "times": [
-        "00:10",
-        "12:20",
-        "18:20"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-25",
-      "movie": "高寮大劫",
-      "version": "數位 國語",
-      "times": [
-        "00:20",
-        "09:40",
-        "12:10",
-        "16:35",
-        "21:00",
-        "23:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-25",
-      "movie": "復仇者聯盟：末日崛起 彩蛋版",
-      "version": "ULTRA IV 英語",
-      "times": [
-        "00:40",
-        "13:05",
-        "16:00"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-25",
-      "movie": "沙丘：第三部",
       "version": "數位 英語",
       "times": [
         "09:00",
@@ -764,16 +728,6 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-25",
-      "movie": "戴帽子的貓",
-      "version": "數位 國語",
-      "times": [
-        "09:20",
-        "14:30"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2026-12-25",
       "movie": "復仇者聯盟：末日崛起 彩蛋版",
       "version": "SCREENX IV 英語",
       "times": [
@@ -788,12 +742,35 @@
     {
       "cinema_id": "station-showtime",
       "date": "2026-12-25",
+      "movie": "戴帽子的貓",
+      "version": "數位 國語",
+      "times": [
+        "09:20",
+        "14:30"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-25",
       "movie": "復仇者聯盟：末日崛起 彩蛋版",
       "version": "DVA IV 英語",
       "times": [
         "09:30",
         "15:25",
         "21:15"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-25",
+      "movie": "高寮大劫",
+      "version": "數位 國語",
+      "times": [
+        "09:40",
+        "12:10",
+        "16:35",
+        "21:00",
+        "23:30"
       ]
     },
     {
@@ -866,6 +843,26 @@
         "17:40",
         "20:30",
         "23:20"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-25",
+      "movie": "沙丘：第三部",
+      "version": "DVA 英語",
+      "times": [
+        "12:20",
+        "18:20"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2026-12-25",
+      "movie": "復仇者聯盟：末日崛起 彩蛋版",
+      "version": "ULTRA IV 英語",
+      "times": [
+        "13:05",
+        "16:00"
       ]
     },
     {
