@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-30T08:31:26+08:00",
+  "updated_at": "2026-12-30T15:15:39+08:00",
   "data_date": "2026-12-30",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -553,20 +553,20 @@
     {
       "cinema_id": "chin-chin",
       "date": "2026-12-30",
-      "movie": "暴戾夜2 Violent Night 2",
-      "version": "一般場次",
-      "times": [
-        "10:00"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-30",
       "movie": "歡迎光臨魔法秘境 Hexed",
       "version": "一般場次",
       "times": [
         "10:20",
         "14:40"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-30",
+      "movie": "暴戾夜2 Violent Night 2",
+      "version": "一般場次",
+      "times": [
+        "10:00"
       ]
     },
     {
