@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2026-12-31T09:51:28+08:00",
+  "updated_at": "2026-12-31T16:46:06+08:00",
   "data_date": "2026-12-31",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -523,24 +523,25 @@
     {
       "cinema_id": "sunrise",
       "date": "2026-12-31",
-      "movie": "歡迎光臨魔法秘境 Hexed",
-      "version": "一般場次",
-      "times": [
-        "10:00"
-      ]
-    },
-    {
-      "cinema_id": "sunrise",
-      "date": "2026-12-31",
       "movie": "憤怒鳥玩電影3：全家總動員 The Angry Birds Movie 3",
       "version": "一般場次",
       "times": [
         "10:00",
         "12:00",
+        "12:30",
         "14:00",
         "16:00",
         "18:00",
         "21:00"
+      ]
+    },
+    {
+      "cinema_id": "sunrise",
+      "date": "2026-12-31",
+      "movie": "歡迎光臨魔法秘境 Hexed",
+      "version": "一般場次",
+      "times": [
+        "10:00"
       ]
     },
     {
@@ -605,6 +606,15 @@
     {
       "cinema_id": "chin-chin",
       "date": "2026-12-31",
+      "movie": "歡迎光臨魔法秘境 Hexed",
+      "version": "一般場次",
+      "times": [
+        "12:00"
+      ]
+    },
+    {
+      "cinema_id": "chin-chin",
+      "date": "2026-12-31",
       "movie": "飢餓遊戲：黎明收割 The Hunger Games: Sunrise on the Reaping",
       "version": "一般場次",
       "times": [
@@ -632,15 +642,6 @@
       "times": [
         "12:10",
         "21:10"
-      ]
-    },
-    {
-      "cinema_id": "chin-chin",
-      "date": "2026-12-31",
-      "movie": "歡迎光臨魔法秘境 Hexed",
-      "version": "一般場次",
-      "times": [
-        "12:00"
       ]
     },
     {
