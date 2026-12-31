@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2027-01-01T00:52:48+08:00",
+  "updated_at": "2027-01-01T06:24:51+08:00",
   "data_date": "2027-01-01",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -770,6 +770,15 @@
     {
       "cinema_id": "station-showtime",
       "date": "2027-01-01",
+      "movie": "神隱少女",
+      "version": "數位 日語",
+      "times": [
+        "09:10"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2027-01-01",
       "movie": "沙丘：第三部",
       "version": "數位 英語",
       "times": [
@@ -784,15 +793,6 @@
         "20:30",
         "22:20",
         "23:20"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2027-01-01",
-      "movie": "神隱少女",
-      "version": "數位 日語",
-      "times": [
-        "09:10"
       ]
     },
     {
