@@ -1,7 +1,7 @@
 {
   "project": "taichung-movie",
   "city": "台中市",
-  "updated_at": "2027-01-02T02:31:40+08:00",
+  "updated_at": "2027-01-02T08:09:11+08:00",
   "data_date": "2027-01-02",
   "notice": "只顯示當日場次；資料由公開影城頁面/API自動更新，實際座位與異動以官方頁面為準。",
   "sources": {
@@ -652,36 +652,6 @@
     {
       "cinema_id": "station-showtime",
       "date": "2027-01-02",
-      "movie": "五月天 5525 大電影：昨日重現",
-      "version": "數位 國語",
-      "times": [
-        "00:30",
-        "09:20",
-        "11:00",
-        "11:30",
-        "13:40",
-        "15:05",
-        "15:50",
-        "18:00",
-        "19:10",
-        "20:10",
-        "22:20"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2027-01-02",
-      "movie": "飢餓遊戲：黎明收割",
-      "version": "數位 英語",
-      "times": [
-        "09:00",
-        "14:50",
-        "22:50"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2027-01-02",
       "movie": "復仇者聯盟：末日崛起 彩蛋版",
       "version": "SCREENX IV 英語",
       "times": [
@@ -693,10 +663,12 @@
     {
       "cinema_id": "station-showtime",
       "date": "2027-01-02",
-      "movie": "神隱少女",
-      "version": "數位 日語",
+      "movie": "飢餓遊戲：黎明收割",
+      "version": "數位 英語",
       "times": [
-        "09:10"
+        "09:00",
+        "14:50",
+        "22:50"
       ]
     },
     {
@@ -720,12 +692,39 @@
     {
       "cinema_id": "station-showtime",
       "date": "2027-01-02",
+      "movie": "神隱少女",
+      "version": "數位 日語",
+      "times": [
+        "09:10"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2027-01-02",
       "movie": "復仇者聯盟：末日崛起 彩蛋版",
       "version": "DVA IV 英語",
       "times": [
         "09:20",
         "15:10",
         "23:00"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2027-01-02",
+      "movie": "五月天 5525 大電影：昨日重現",
+      "version": "數位 國語",
+      "times": [
+        "09:20",
+        "11:00",
+        "11:30",
+        "13:40",
+        "15:05",
+        "15:50",
+        "18:00",
+        "19:10",
+        "20:10",
+        "22:20"
       ]
     },
     {
@@ -741,6 +740,15 @@
     {
       "cinema_id": "station-showtime",
       "date": "2027-01-02",
+      "movie": "歡迎光臨魔法秘境",
+      "version": "數位 國語",
+      "times": [
+        "09:50"
+      ]
+    },
+    {
+      "cinema_id": "station-showtime",
+      "date": "2027-01-02",
       "movie": "高寮大劫",
       "version": "數位 國語",
       "times": [
@@ -749,15 +757,6 @@
         "18:30",
         "20:55",
         "23:20"
-      ]
-    },
-    {
-      "cinema_id": "station-showtime",
-      "date": "2027-01-02",
-      "movie": "歡迎光臨魔法秘境",
-      "version": "數位 國語",
-      "times": [
-        "09:50"
       ]
     },
     {
